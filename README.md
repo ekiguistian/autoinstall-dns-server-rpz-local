@@ -138,7 +138,7 @@ Harusnya hasilnya juga keluar dari `127.0.0.1#53`.
 
 ## Dukungan anda berarti bagi saya untuk mengembangkan dan menemukan lebih banyak inspirasi.
 
-[Dukung Eki melalui Saweria](https://saweria.co/ekiguistian)
+[Traktir Saya Kopi](https://saweria.co/ekiguistian)
 
 <a href="https://saweria.co/ekiguistian">
   <img src="./ekiguistian.png" alt="QR Saweria Eki Guistian" width="320" />
@@ -152,7 +152,7 @@ Harusnya hasilnya juga keluar dari `127.0.0.1#53`.
 
 <p align="center">
   ❤️ Created by <b>Leo Ganteng</b> | 
-  ☕ Support me via <a href="https://saweria.co/ekiguistian">Dukung Eki melalui Saweria</a>
+  ☕ Support me via <a href="https://saweria.co/ekiguistian">Traktir Saya Kopi</a>
 </p>
 
 <p align="center">
